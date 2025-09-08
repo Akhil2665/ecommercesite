@@ -14,11 +14,13 @@ export default function Navbar() {
         <Link to="/">Ecom</Link>
       </div>
       <div className="nav-links">
+        {user && <Link to="/">Home</Link>}
         <Link to="/cart">Cart ({count})</Link>
         {user ? (
           <>
             <span className="greeting">Hi, {user.name}</span>
             <button
+              className="logout-btn"
               onClick={() => {
                 logout();
                 navigate("/login", { replace: true });

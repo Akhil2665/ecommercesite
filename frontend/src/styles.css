@@ -151,3 +151,26 @@ body {
   border-radius: 4px;
   cursor: pointer;
 }
+.logout-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.logout-btn:hover {
+  background-color: #e04343;
+}
+.remove-btn {
+  background-color: #ed6565;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: auto;
+}
+.remove-btn:hover {
+  background-color: #a91e1e;
+}

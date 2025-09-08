@@ -20,6 +20,13 @@
       "email": "akhil246@gmail.com",
       "passwordHash": "$2b$10$LP2kqsU8AZxrUaYO2nDH6ejIjlnhmUxY.L5g59oN2EDSZQl6D01di",
       "createdAt": "2025-09-08T16:32:22.499Z"
+    },
+    {
+      "id": "caab1d92-2495-4118-b688-800556f36389",
+      "name": "Akhil P",
+      "email": "akhil223@gmail.com",
+      "passwordHash": "$2b$10$XFBvkVuXUBS2U2SdBKOPreT/a.3ZJYQNznBMCRHwUBLdXFj2UXJvm",
+      "createdAt": "2025-09-08T17:32:18.286Z"
     }
   ],
   "items": [],

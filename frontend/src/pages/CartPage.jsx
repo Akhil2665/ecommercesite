@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import Navbar from "../components/Navbar";
 
 export default function CartPage() {
   const [cart, setCart] = useState([]);
@@ -29,10 +30,7 @@ export default function CartPage() {
                 <span>
                   {item.title} - ${item.price}
                 </span>
-                <button
-                  onClick={() => removeItem(i)}
-                  className="bg-red-600 text-white px-3 py-1 rounded"
-                >
+                <button onClick={() => removeItem(i)} className="remove-btn">
                   Remove
                 </button>
               </li>
