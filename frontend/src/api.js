@@ -1,11 +1,11 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api", // backend server
+  baseURL: "http://localhost:4000/api", // backend server
 });
 
-const Production_API = axios.create({
-  baseURL: "https://fakestoreapi.com/products", // production server
+const productionAPI = axios.create({
+  baseURL: "https://fakestoreapi.com/products", // public API for demonstration or fallback purposes
 });
 
 // Attach token if exists
@@ -17,5 +17,5 @@ API.interceptors.request.use((req) => {
   return req;
 });
 
-export { Production_API };
+export { productionAPI };
 export default API;

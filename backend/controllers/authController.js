@@ -17,6 +17,7 @@ function signToken(user) {
 
 async function signup(req, res) {
   const { name, email, password } = req.body;
+  console.log("userdata", name, email, password);
   if (!name || !email || !password)
     return res.status(400).json({ error: "name, email, password required" });
   try {
@@ -36,6 +37,7 @@ async function signup(req, res) {
 
 async function login(req, res) {
   const { email, password } = req.body;
+  console.log("userlogindata", email, password);
   if (!email || !password)
     return res.status(400).json({ error: "email and password required" });
   try {
