@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": "269ab021-838b-4bf0-9492-9276597814a1",
+      "name": "Akhil",
+      "email": "akhil@gmail.com",
+      "passwordHash": "$2b$10$kx5aR45eFWvipE7CdnxFsO1oWBMO7kynIvyYM5fhoh1tCV5rQ14jm",
+      "createdAt": "2025-09-08T09:36:34.466Z"
+    }
+  ],
+  "items": [],
+  "carts": []
+}
